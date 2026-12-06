@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gleiverson Morete | Product Engineering</title>
+<meta name="description" content="Product engineering for field service, retail operations and AI workflows.">
+<link rel="stylesheet" href="portfolio.css">
+<script defer src="workflow.js"></script>
+<script defer src="ui.js"></script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to project work</a>
+<nav aria-label="Portfolio"><a class="brand" href="#top">GM<span>.</span></a><div><a href="#work">Projects</a><a href="#demo">Try the demo</a><a href="https://github.com/vixainlbr1">GitHub ↗</a></div></nav>
+<main id="top">
+<header class="hero">
+<div>
+<p class="eyebrow">Portfolio / Gleiverson Morete</p>
+<h1>Software for work<br>that happens <em>in the field.</em></h1>
+<p class="intro">I’m a mechanical engineer turned hands-on software builder in Groningen. I build products for technicians, hiring teams and operators, drawing on 12+ years in industrial reliability.</p>
+<a class="cta" href="#work">Explore selected work ↓</a>
+</div>
+<aside aria-label="Engineering focus">
+<p class="eyebrow">Where I work best</p>
+<p>Field service &amp; maintenance</p>
+<p>Operational web &amp; mobile tools</p>
+<p>AI tools with human approval</p>
+</aside>
+</header>
+<section id="work" aria-labelledby="work-title">
+<p class="eyebrow">01 / Selected work</p>
+<h2 id="work-title">Three products, three problems</h2>
+<div class="cards">
+<article>
+<p class="tag">Field service · Mobile</p>
+<h3>Inovar Service</h3>
+<p>Technicians need to record work and collect a signature even when the job site has no signal. I develop the platform that supports this field-service workflow.</p>
+<p><strong>The product decision:</strong> saving a signed record locally is not the same as closing a work order. The app can queue the record, but completion depends on server confirmation.</p>
+<a href="https://apps.apple.com/br/app/inovar-service/id6835215021">Public App Store release notes ↗</a>
+</article>
+<article>
+<p class="tag">Retail · Recruiting</p>
+<h3>RGIS Netherlands</h3>
+<p>As a retail inventory team lead, I independently designed and built a bilingual recruitment and onboarding platform for RGIS Netherlands.</p>
+<p><strong>The product decision:</strong> give applicants a simple public path to apply and staff a separate way to manage hiring, rather than forcing both groups into the same interface.</p>
+<a href="https://workatrgis.nl/">Public recruitment website ↗</a>
+</article>
+<article>
+<p class="tag">Applied AI · Integrations</p>
+<h3>VixAI Connect</h3>
+<p>I developed tools that connect AI assistants with business workflows. VixAI Connect gives an assistant a way to draft and preview Instagram content.</p>
+<p><strong>The product decision:</strong> the user approves the content before the system publishes or schedules it. Drafting alone doesn't give an agent permission to post.</p>
+<a href="https://github.com/vixainlbr1/vixai-connect">Public documentation &amp; examples ↗</a>
+</article>
+</div>
+</section>
+<section id="demo" aria-labelledby="demo-title">
+<p class="eyebrow">02 / Interactive example</p>
+<h2 id="demo-title">What if the connection drops?</h2>
+<p class="demo-intro">This is an original simulation using a fictional work order. Take the device offline, save a sample sign-off, then reconnect and sync. To see why retry-safe requests matter, drop one reply before retrying.</p>
+<div class="demo">
+<div>
+<p class="eyebrow">Workshop sample / DEMO-104</p>
+<h3>Inspect cooling-system hose</h3>
+<dl><div><dt>Connection</dt><dd id="connection">Online</dd></div><div><dt>Work order</dt><dd id="status">Draft</dd></div><div><dt>Server writes</dt><dd id="writes">0</dd></div><div><dt>Receipt</dt><dd id="receipt">Not received</dd></div></dl>
+<div class="actions"><button id="network" type="button">Go offline</button><button id="capture" type="button">Save sample sign-off</button><button id="sync" type="button">Sync</button><button id="reset" type="button" class="quiet">Reset</button></div>
+<label><input type="checkbox" id="drop"> Lose the next sync reply</label>
+</div>
+<aside class="trace">
+<p class="eyebrow">Event log</p>
+<ol id="log" aria-live="polite" aria-relevant="additions text"><li>Ready. Nothing has been saved yet.</li></ol>
+</aside>
+</div>
+<p class="note">This demo illustrates local capture, confirmation and safe retries in browser memory. It does not persist to a device, contact a real server, use company code, or collect a signature.</p>
+<noscript><p>Enable JavaScript to use the simulation. The project write-ups do not require it.</p></noscript>
+</section>
+</main>
+<footer><span>Gleiverson Morete · Groningen, Netherlands</span><a href="https://github.com/vixainlbr1">Public GitHub profile ↗</a></footer>
+</body>
+</html>
